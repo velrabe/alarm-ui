@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Aura — AI Morning Coach</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <div class="page-container">
+    <div class="device-container">
+      <div class="device-frame">
+        <div class="device-notch-container">
+          <div class="device-notch"></div>
+        </div>
+
+        <div class="device-screen-container">
+
+          <!-- 1. ALARM LIST -->
+          <div class="screen screen-active" data-screen="home">
+            <div class="status-bar-container">
+              <div class="status-bar-left-container">
+                <span class="status-bar-time">06:04</span>
+              </div>
+              <div class="status-bar-right-container">
+                <div class="status-bar-icon-wrapper"><i data-lucide="signal" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-icon-wrapper"><i data-lucide="wifi" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-battery-container"><div class="status-bar-icon-wrapper"><i data-lucide="battery-full" class="status-bar-icon-svg"></i></div></div>
+              </div>
+            </div>
+
+            <div class="home-content-container">
+              <div class="product-header-container">
+                <div class="product-brand-row-container">
+                  <div class="product-logo-container">
+                    <div class="product-logo-icon-wrapper">
+                      <i data-lucide="sunrise" class="icon-svg product-logo-icon"></i>
+                    </div>
+                  </div>
+                  <div class="product-title-block-container">
+                    <span class="product-name-text">Aura</span>
+                    <span class="product-tagline-text">Your AI morning coach</span>
+                  </div>
+                </div>
+                <div class="product-value-container">
+                  <span class="product-value-text">Wake up · Motivate · Build habits</span>
+                </div>
+                <div class="streak-badge-container">
+                  <div class="streak-icon-wrapper">
+                    <i data-lucide="flame" class="icon-svg streak-icon"></i>
+                  </div>
+                  <div class="text-wrapper">
+                    <span class="streak-text">7 day streak</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="alarm-list-container">
+                <div class="alarm-card-container" data-nav="edit">
+                  <div class="alarm-card-top-container">
+                    <div class="alarm-time-container">
+                      <span class="alarm-time-text">07:00</span>
+                    </div>
+                    <div class="alarm-toggle-container">
+                      <button class="toggle-switch toggle-on" type="button" aria-label="Toggle alarm">
+                        <span class="toggle-knob"></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="alarm-label-container">
+                    <span class="alarm-label-text">Morning Rise</span>
+                  </div>
+                  <div class="alarm-meta-container">
+                    <div class="alarm-meta-chip-container">
+                      <div class="alarm-meta-icon-wrapper"><i data-lucide="volume-2" class="icon-svg alarm-meta-icon"></i></div>
+                      <span class="alarm-meta-text">Coach Mike</span>
+                    </div>
+                    <div class="alarm-meta-chip-container alarm-meta-chip-linked">
+                      <div class="alarm-meta-icon-wrapper"><i data-lucide="target" class="icon-svg alarm-meta-icon"></i></div>
+                      <span class="alarm-meta-text">3 goals linked</span>
+                    </div>
+                  </div>
+                  <div class="alarm-bottom-container">
+                    <div class="alarm-dots-container">
+                      <span class="alarm-dot alarm-dot-active"></span>
+                      <span class="alarm-dot alarm-dot-active"></span>
+                      <span class="alarm-dot alarm-dot-active"></span>
+                      <span class="alarm-dot alarm-dot-active"></span>
+                      <span class="alarm-dot alarm-dot-active"></span>
+                      <span class="alarm-dot"></span>
+                      <span class="alarm-dot"></span>
+                    </div>
+                    <div class="alarm-actions-container">
+                      <button class="alarm-action-btn alarm-action-btn-primary" type="button" data-nav="wakeup" aria-label="Preview wake-up">
+                        <div class="icon-wrapper"><i data-lucide="play" class="icon-svg"></i></div>
+                      </button>
+                      <button class="alarm-action-btn" type="button" aria-label="Repeat">
+                        <div class="icon-wrapper"><i data-lucide="repeat-2" class="icon-svg"></i></div>
+                      </button>
+                      <button class="alarm-action-btn alarm-action-btn-danger" type="button" aria-label="Delete">
+                        <div class="icon-wrapper"><i data-lucide="trash-2" class="icon-svg"></i></div>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="alarm-card-container alarm-card-secondary" data-nav="edit">
+                  <div class="alarm-card-top-container">
+                    <div class="alarm-time-container">
+                      <span class="alarm-time-text alarm-time-text-muted">10:00</span>
+                    </div>
+                    <div class="alarm-toggle-container">
+                      <button class="toggle-switch toggle-on" type="button" aria-label="Toggle alarm">
+                        <span class="toggle-knob"></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="alarm-label-container">
+                    <span class="alarm-label-text">Weekend Sleep-in</span>
+                  </div>
+                  <div class="alarm-meta-container">
+                    <div class="alarm-meta-chip-container">
+                      <div class="alarm-meta-icon-wrapper"><i data-lucide="volume-2" class="icon-svg alarm-meta-icon"></i></div>
+                      <span class="alarm-meta-text">Sofia · Gentle</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="home-bottom-container">
+                <div class="home-quick-nav-container">
+                  <button class="home-quick-nav-btn" type="button" data-nav="chat">
+                    <div class="icon-wrapper"><i data-lucide="message-circle" class="icon-svg"></i></div>
+                    <div class="text-wrapper"><span class="home-quick-nav-text">AI Chat</span></div>
+                  </button>
+                  <button class="home-quick-nav-btn" type="button" data-nav="wakeup">
+                    <div class="icon-wrapper"><i data-lucide="sun" class="icon-svg"></i></div>
+                    <div class="text-wrapper"><span class="home-quick-nav-text">Wake Up</span></div>
+                  </button>
+                </div>
+
+                <div class="home-fab-container">
+                  <button class="fab-btn fab-btn-wide" type="button" data-nav="edit" aria-label="Create alarm">
+                    <div class="icon-wrapper"><i data-lucide="plus" class="icon-svg icon-svg-fab"></i></div>
+                    <div class="text-wrapper"><span class="fab-label-text">Create Alarm</span></div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="home-indicator-container"><span class="home-indicator"></span></div>
+          </div>
+
+          <!-- 2. CREATE ALARM -->
+          <div class="screen" data-screen="edit">
+            <div class="status-bar-container">
+              <div class="status-bar-left-container"><span class="status-bar-time">06:04</span></div>
+              <div class="status-bar-right-container">
+                <div class="status-bar-icon-wrapper"><i data-lucide="signal" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-icon-wrapper"><i data-lucide="wifi" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-battery-container"><div class="status-bar-icon-wrapper"><i data-lucide="battery-full" class="status-bar-icon-svg"></i></div></div>
+              </div>
+            </div>
+
+            <div class="edit-header-container">
+              <button class="edit-header-btn" type="button" data-nav="home" aria-label="Back">
+                <div class="icon-wrapper"><i data-lucide="arrow-left" class="icon-svg"></i></div>
+              </button>
+              <div class="edit-title-container">
+                <span class="edit-title-text">Create Alarm</span>
+                <span class="edit-subtitle-text">AI alarm setup</span>
+              </div>
+              <button class="edit-header-btn edit-header-btn-danger" type="button" aria-label="Delete">
+                <div class="icon-wrapper"><i data-lucide="trash-2" class="icon-svg"></i></div>
+              </button>
+            </div>
+
+            <div class="edit-content-container">
+              <div class="edit-time-display-container">
+                <span class="edit-time-text" id="editTimeDisplay">07:00</span>
+              </div>
+
+              <div class="edit-settings-card-container">
+                <div class="edit-row-container">
+                  <div class="edit-row-label-container"><span class="edit-row-label">Enabled</span></div>
+                  <div class="edit-row-control-container">
+                    <button class="toggle-switch toggle-on" type="button" id="editToggle" aria-label="Toggle">
+                      <span class="toggle-knob"></span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="edit-repeat-section-container">
+                  <div class="edit-repeat-label-container"><span class="edit-row-label">Repeat</span></div>
+                  <div class="edit-days-container" id="editDays">
+                    <button class="edit-day-btn edit-day-active" type="button" data-day="0"><span class="edit-day-text">M</span></button>
+                    <button class="edit-day-btn edit-day-active" type="button" data-day="1"><span class="edit-day-text">T</span></button>
+                    <button class="edit-day-btn edit-day-active" type="button" data-day="2"><span class="edit-day-text">W</span></button>
+                    <button class="edit-day-btn edit-day-active" type="button" data-day="3"><span class="edit-day-text">T</span></button>
+                    <button class="edit-day-btn edit-day-active" type="button" data-day="4"><span class="edit-day-text">F</span></button>
+                    <button class="edit-day-btn" type="button" data-day="5"><span class="edit-day-text">S</span></button>
+                    <button class="edit-day-btn" type="button" data-day="6"><span class="edit-day-text">S</span></button>
+                  </div>
+                </div>
+
+                <div class="edit-input-container">
+                  <label class="edit-input-label" for="alarmName">Alarm name</label>
+                  <input class="edit-input-field" type="text" id="alarmName" value="Morning Rise">
+                </div>
+
+                <button class="edit-link-row-container" type="button" data-nav="goals">
+                  <div class="edit-link-row-left-container">
+                    <div class="edit-link-icon-wrapper edit-link-icon-goals">
+                      <i data-lucide="target" class="icon-svg"></i>
+                    </div>
+                    <div class="edit-row-label-container">
+                      <span class="edit-row-label">Linked goals</span>
+                      <span class="edit-row-sublabel">Connected to your habits</span>
+                    </div>
+                  </div>
+                  <div class="edit-link-status-container">
+                    <span class="edit-link-status edit-link-status-on">✓ 3 linked</span>
+                    <div class="icon-wrapper"><i data-lucide="chevron-right" class="icon-svg icon-svg-chevron"></i></div>
+                  </div>
+                </button>
+
+                <button class="edit-link-row-container" type="button" data-nav="character">
+                  <div class="edit-link-row-left-container">
+                    <div class="edit-link-icon-wrapper edit-link-icon-voice">
+                      <i data-lucide="volume-2" class="icon-svg"></i>
+                    </div>
+                    <div class="edit-row-label-container">
+                      <span class="edit-row-label">AI voice</span>
+                      <span class="edit-row-sublabel">Who wakes you up</span>
+                    </div>
+                  </div>
+                  <div class="edit-link-status-container">
+                    <span class="edit-character-value" id="selectedCharacter">Coach Mike</span>
+                    <div class="icon-wrapper"><i data-lucide="chevron-right" class="icon-svg icon-svg-chevron"></i></div>
+                  </div>
+                </button>
+
+                <button class="edit-preview-voice-btn" type="button" id="previewVoiceBtn">
+                  <div class="icon-wrapper"><i data-lucide="play" class="icon-svg"></i></div>
+                  <div class="text-wrapper"><span class="edit-preview-voice-text">Preview voice</span></div>
+                </button>
+              </div>
+
+              <div class="edit-save-container">
+                <button class="edit-save-btn" type="button" data-nav="home">
+                  <div class="text-wrapper"><span class="edit-save-text">Save Alarm</span></div>
+                </button>
+              </div>
+            </div>
+
+            <div class="home-indicator-container"><span class="home-indicator"></span></div>
+          </div>
+
+          <!-- 3. AI CHAT -->
+          <div class="screen" data-screen="chat">
+            <div class="status-bar-container">
+              <div class="status-bar-left-container"><span class="status-bar-time">06:04</span></div>
+              <div class="status-bar-right-container">
+                <div class="status-bar-icon-wrapper"><i data-lucide="signal" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-icon-wrapper"><i data-lucide="wifi" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-battery-container"><div class="status-bar-icon-wrapper"><i data-lucide="battery-full" class="status-bar-icon-svg"></i></div></div>
+              </div>
+            </div>
+
+            <div class="chat-header-container">
+              <button class="chat-header-btn" type="button" data-nav="home" aria-label="Back">
+                <div class="icon-wrapper"><i data-lucide="arrow-left" class="icon-svg"></i></div>
+              </button>
+              <div class="chat-header-title-container">
+                <span class="chat-header-title">Aura AI</span>
+                <span class="chat-header-subtitle">Turn intentions into habits</span>
+              </div>
+              <button class="chat-header-btn" type="button" data-nav="wakeup" aria-label="Goals">
+                <div class="icon-wrapper"><i data-lucide="target" class="icon-svg"></i></div>
+              </button>
+            </div>
+
+            <div class="chat-messages-container" id="chatMessages">
+              <div class="chat-message-row chat-message-ai">
+                <div class="chat-avatar-small-container">
+                  <img class="chat-avatar-small-img" src="https://i.pravatar.cc/80?u=auraai" alt="Aura">
+                </div>
+                <div class="chat-bubble-container chat-bubble-ai">
+                  <p class="chat-bubble-text">Hi! Tell me what you want to achieve — by text or voice. I'll turn it into morning goals and link them to your alarm.</p>
+                </div>
+              </div>
+
+              <div class="chat-message-row chat-message-user">
+                <div class="chat-bubble-container chat-bubble-user">
+                  <p class="chat-bubble-text">I want to start running three times a week.</p>
+                </div>
+              </div>
+
+              <div class="chat-message-row chat-message-ai">
+                <div class="chat-avatar-small-container">
+                  <img class="chat-avatar-small-img" src="https://i.pravatar.cc/80?u=auraai" alt="Aura">
+                </div>
+                <div class="chat-bubble-container chat-bubble-ai">
+                  <p class="chat-bubble-text">Here are three goals for your morning routine. Review each one below:</p>
+                </div>
+              </div>
+
+              <div class="chat-message-row chat-message-system-list">
+                <div class="chat-system-list-container">
+                  <div class="chat-system-list-header-container">
+                    <div class="chat-system-list-icon-wrapper">
+                      <i data-lucide="list-checks" class="icon-svg chat-system-list-icon"></i>
+                    </div>
+                    <div class="chat-system-list-header-text-container">
+                      <span class="chat-system-list-title">Suggested goals</span>
+                      <span class="chat-system-list-subtitle">Review and confirm each one</span>
+                    </div>
+                  </div>
+
+                  <div class="chat-system-list-items-container">
+                    <div class="chat-system-list-item chat-message-goal-proposal" data-goal-id="1">
+                      <div class="chat-system-list-item-body-container">
+                        <div class="chat-system-list-item-top-container">
+                          <div class="chat-system-list-item-index-container">
+                            <span class="chat-system-list-item-index">1</span>
+                          </div>
+                          <div class="chat-system-goal-text-container">
+                            <span class="chat-system-goal-text">Run 3× per week</span>
+                          </div>
+                        </div>
+                        <div class="chat-goal-actions-container">
+                          <button class="chat-goal-decline-btn" type="button" data-goal-action="decline">
+                            <div class="text-wrapper"><span class="chat-goal-decline-text">Decline</span></div>
+                          </button>
+                          <button class="chat-goal-approve-btn" type="button" data-goal-action="approve">
+                            <div class="text-wrapper"><span class="chat-goal-approve-text">Approve</span></div>
+                          </button>
+                        </div>
+                        <div class="chat-goal-status-container">
+                          <div class="chat-goal-status-icon-wrapper">
+                            <i data-lucide="check" class="icon-svg chat-goal-status-icon"></i>
+                          </div>
+                          <div class="text-wrapper"><span class="chat-goal-status-text">Added to your goals</span></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chat-system-list-item chat-message-goal-proposal" data-goal-id="2">
+                      <div class="chat-system-list-item-body-container">
+                        <div class="chat-system-list-item-top-container">
+                          <div class="chat-system-list-item-index-container">
+                            <span class="chat-system-list-item-index">2</span>
+                          </div>
+                          <div class="chat-system-goal-text-container">
+                            <span class="chat-system-goal-text">Stretch after waking up</span>
+                          </div>
+                        </div>
+                        <div class="chat-goal-actions-container">
+                          <button class="chat-goal-decline-btn" type="button" data-goal-action="decline">
+                            <div class="text-wrapper"><span class="chat-goal-decline-text">Decline</span></div>
+                          </button>
+                          <button class="chat-goal-approve-btn" type="button" data-goal-action="approve">
+                            <div class="text-wrapper"><span class="chat-goal-approve-text">Approve</span></div>
+                          </button>
+                        </div>
+                        <div class="chat-goal-status-container">
+                          <div class="chat-goal-status-icon-wrapper">
+                            <i data-lucide="check" class="icon-svg chat-goal-status-icon"></i>
+                          </div>
+                          <div class="text-wrapper"><span class="chat-goal-status-text">Added to your goals</span></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chat-system-list-item chat-message-goal-proposal" data-goal-id="3">
+                      <div class="chat-system-list-item-body-container">
+                        <div class="chat-system-list-item-top-container">
+                          <div class="chat-system-list-item-index-container">
+                            <span class="chat-system-list-item-index">3</span>
+                          </div>
+                          <div class="chat-system-goal-text-container">
+                            <span class="chat-system-goal-text">Drink water every morning</span>
+                          </div>
+                        </div>
+                        <div class="chat-goal-actions-container">
+                          <button class="chat-goal-decline-btn" type="button" data-goal-action="decline">
+                            <div class="text-wrapper"><span class="chat-goal-decline-text">Decline</span></div>
+                          </button>
+                          <button class="chat-goal-approve-btn" type="button" data-goal-action="approve">
+                            <div class="text-wrapper"><span class="chat-goal-approve-text">Approve</span></div>
+                          </button>
+                        </div>
+                        <div class="chat-goal-status-container">
+                          <div class="chat-goal-status-icon-wrapper">
+                            <i data-lucide="check" class="icon-svg chat-goal-status-icon"></i>
+                          </div>
+                          <div class="text-wrapper"><span class="chat-goal-status-text">Added to your goals</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chat-system-list-footer-container" id="approveAllRow">
+                    <button class="chat-approve-all-btn" type="button" id="approveAllBtn">
+                      <div class="icon-wrapper"><i data-lucide="check-check" class="icon-svg"></i></div>
+                      <div class="text-wrapper"><span class="chat-approve-all-text">Approve all</span></div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat-message-row chat-message-user chat-message-voice" id="voiceUserMsg" style="display:none">
+                <div class="chat-bubble-container chat-bubble-user chat-bubble-voice">
+                  <div class="chat-voice-row-container">
+                    <div class="chat-voice-icon-wrapper"><i data-lucide="mic" class="icon-svg"></i></div>
+                    <p class="chat-bubble-text">I want to drink more water and go to the gym.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="chat-input-container">
+              <div class="chat-input-field-container">
+                <input class="chat-input-field" type="text" placeholder="Describe your goals...">
+              </div>
+              <button class="chat-mic-btn" type="button" id="chatMicBtn" aria-label="Voice input">
+                <div class="icon-wrapper"><i data-lucide="mic" class="icon-svg"></i></div>
+              </button>
+              <button class="chat-send-btn" type="button" id="chatSendBtn" aria-label="Send">
+                <div class="icon-wrapper"><i data-lucide="arrow-up" class="icon-svg icon-svg-send"></i></div>
+              </button>
+            </div>
+
+            <div class="home-indicator-container"><span class="home-indicator"></span></div>
+          </div>
+
+          <!-- 4. WAKE-UP EXPERIENCE -->
+          <div class="screen screen-wakeup" data-screen="wakeup">
+            <div class="wakeup-bg-container"></div>
+
+            <div class="wakeup-content-container">
+              <div class="wakeup-time-container">
+                <span class="wakeup-time-text">07:00</span>
+              </div>
+
+              <div class="wakeup-coach-container">
+                <div class="wakeup-coach-avatar-container">
+                  <img class="wakeup-coach-avatar-img" src="https://i.pravatar.cc/256?u=coachmike" alt="">
+                </div>
+                <div class="wakeup-coach-badge-container">
+                  <span class="wakeup-coach-badge-text">Coach Mike · Motivational</span>
+                </div>
+              </div>
+
+              <div class="wakeup-message-container">
+                <p class="wakeup-greeting-text">🌞 Good morning.</p>
+                <p class="wakeup-quote-text">Yesterday is over.<br>Today is still yours.<br>Let's make it count.</p>
+              </div>
+
+              <div class="wakeup-goals-card-container">
+                <div class="wakeup-goals-header-container">
+                  <span class="wakeup-goals-title">Today's goals</span>
+                  <div class="streak-badge-container streak-badge-small">
+                    <div class="streak-icon-wrapper"><i data-lucide="flame" class="icon-svg streak-icon"></i></div>
+                    <div class="text-wrapper"><span class="streak-text">7 day streak</span></div>
+                  </div>
+                </div>
+                <div class="wakeup-goals-list-container">
+                  <button class="wakeup-goal-row-container" type="button" data-goal="water">
+                    <div class="wakeup-goal-check-container"><span class="wakeup-goal-check"></span></div>
+                    <div class="text-wrapper"><span class="wakeup-goal-text">Drink water</span></div>
+                  </button>
+                  <button class="wakeup-goal-row-container" type="button" data-goal="walk">
+                    <div class="wakeup-goal-check-container"><span class="wakeup-goal-check"></span></div>
+                    <div class="text-wrapper"><span class="wakeup-goal-text">Morning walk</span></div>
+                  </button>
+                  <button class="wakeup-goal-row-container" type="button" data-goal="project">
+                    <div class="wakeup-goal-check-container"><span class="wakeup-goal-check"></span></div>
+                    <div class="text-wrapper"><span class="wakeup-goal-text">Finish project</span></div>
+                  </button>
+                </div>
+              </div>
+
+              <div class="wakeup-actions-container">
+                <button class="wakeup-snooze-btn" type="button" data-nav="home">
+                  <div class="text-wrapper"><span class="wakeup-snooze-text">Snooze</span></div>
+                </button>
+                <button class="wakeup-dismiss-btn" type="button" data-nav="home">
+                  <div class="text-wrapper"><span class="wakeup-dismiss-text">I'm up!</span></div>
+                </button>
+              </div>
+            </div>
+
+            <div class="home-indicator-container home-indicator-light"><span class="home-indicator"></span></div>
+          </div>
+
+          <!-- 5. CHARACTER GALLERY -->
+          <div class="screen" data-screen="character">
+            <div class="status-bar-container">
+              <div class="status-bar-left-container"><span class="status-bar-time">06:04</span></div>
+              <div class="status-bar-right-container">
+                <div class="status-bar-icon-wrapper"><i data-lucide="signal" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-icon-wrapper"><i data-lucide="wifi" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-battery-container"><div class="status-bar-icon-wrapper"><i data-lucide="battery-full" class="status-bar-icon-svg"></i></div></div>
+              </div>
+            </div>
+
+            <div class="character-page-header-container">
+              <button class="edit-header-btn character-page-back-btn" type="button" data-nav="edit" aria-label="Back">
+                <div class="icon-wrapper"><i data-lucide="arrow-left" class="icon-svg"></i></div>
+              </button>
+              <div class="character-page-title-container">
+                <span class="character-page-title">Choose Your Coach</span>
+                <span class="character-page-subtitle">Voice & personality for wake-up</span>
+              </div>
+              <div class="character-page-header-spacer-container"></div>
+            </div>
+
+            <div class="character-content-container">
+              <div class="character-carousel-container">
+                <div class="character-slide character-slide-active" data-character="Coach Mike" data-voice="Energetic" data-style="Motivational">
+                  <div class="character-photo-container">
+                    <img class="character-photo-img" src="https://i.pravatar.cc/256?u=coachmike" alt="">
+                  </div>
+                  <div class="character-card-container">
+                    <div class="character-tags-container">
+                      <span class="character-tag">Coach</span>
+                      <span class="character-tag character-tag-accent">Motivational</span>
+                    </div>
+                    <div class="character-name-container"><span class="character-name-text">Coach Mike</span></div>
+                    <div class="character-voice-container"><span class="character-voice-text">Energetic · Strict when needed</span></div>
+                    <div class="character-desc-container"><span class="character-desc-text">Pushes you hard. No excuses before coffee.</span></div>
+                    <button class="character-listen-btn" type="button">
+                      <div class="icon-wrapper"><i data-lucide="play" class="icon-svg icon-svg-listen"></i></div>
+                      <div class="text-wrapper"><span class="character-listen-text">Preview voice</span></div>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="character-slide" data-character="Sofia" data-voice="Warm & caring" data-style="Gentle">
+                  <div class="character-photo-container">
+                    <img class="character-photo-img" src="https://i.pravatar.cc/256?u=sofia" alt="">
+                  </div>
+                  <div class="character-card-container">
+                    <div class="character-tags-container">
+                      <span class="character-tag">Gentle</span>
+                      <span class="character-tag character-tag-accent">Warm</span>
+                    </div>
+                    <div class="character-name-container"><span class="character-name-text">Sofia</span></div>
+                    <div class="character-voice-container"><span class="character-voice-text">Warm & caring · Gentle</span></div>
+                    <div class="character-desc-container"><span class="character-desc-text">Soft wake-ups with mindful encouragement.</span></div>
+                    <button class="character-listen-btn" type="button">
+                      <div class="icon-wrapper"><i data-lucide="play" class="icon-svg icon-svg-listen"></i></div>
+                      <div class="text-wrapper"><span class="character-listen-text">Preview voice</span></div>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="character-slide" data-character="Zen Master" data-voice="Mindful" data-style="Gentle">
+                  <div class="character-photo-container">
+                    <img class="character-photo-img" src="https://i.pravatar.cc/256?u=zenmaster" alt="">
+                  </div>
+                  <div class="character-card-container">
+                    <div class="character-tags-container">
+                      <span class="character-tag">Wise Owl</span>
+                      <span class="character-tag character-tag-accent">Mindful</span>
+                    </div>
+                    <div class="character-name-container"><span class="character-name-text">Zen Master</span></div>
+                    <div class="character-voice-container"><span class="character-voice-text">Calm · Mindful</span></div>
+                    <div class="character-desc-container"><span class="character-desc-text">Breathe. Center. Begin the day with clarity.</span></div>
+                    <button class="character-listen-btn" type="button">
+                      <div class="icon-wrapper"><i data-lucide="play" class="icon-svg icon-svg-listen"></i></div>
+                      <div class="text-wrapper"><span class="character-listen-text">Preview voice</span></div>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="character-slide" data-character="Alex" data-voice="Calm & focused" data-style="Minimal">
+                  <div class="character-photo-container character-photo-emoji">
+                    <div class="character-emoji-container"><span class="character-emoji">🤖</span></div>
+                  </div>
+                  <div class="character-card-container">
+                    <div class="character-tags-container">
+                      <span class="character-tag">Robot</span>
+                      <span class="character-tag character-tag-accent">Minimal AI</span>
+                    </div>
+                    <div class="character-name-container"><span class="character-name-text">Alex</span></div>
+                    <div class="character-voice-container"><span class="character-voice-text">Calm & focused · Minimal</span></div>
+                    <div class="character-desc-container"><span class="character-desc-text">Clean, efficient briefings. Zero fluff.</span></div>
+                    <button class="character-listen-btn" type="button">
+                      <div class="icon-wrapper"><i data-lucide="play" class="icon-svg icon-svg-listen"></i></div>
+                      <div class="text-wrapper"><span class="character-listen-text">Preview voice</span></div>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="character-slide" data-character="Whiskers" data-voice="Funny" data-style="Funny">
+                  <div class="character-photo-container character-photo-emoji">
+                    <div class="character-emoji-container"><span class="character-emoji">🐱</span></div>
+                  </div>
+                  <div class="character-card-container">
+                    <div class="character-tags-container">
+                      <span class="character-tag">Cat</span>
+                      <span class="character-tag character-tag-accent">Funny</span>
+                    </div>
+                    <div class="character-name-container"><span class="character-name-text">Whiskers</span></div>
+                    <div class="character-voice-container"><span class="character-voice-text">Playful · Funny</span></div>
+                    <div class="character-desc-container"><span class="character-desc-text">Wake up smiling. Mornings can be fun.</span></div>
+                    <button class="character-listen-btn" type="button">
+                      <div class="icon-wrapper"><i data-lucide="play" class="icon-svg icon-svg-listen"></i></div>
+                      <div class="text-wrapper"><span class="character-listen-text">Preview voice</span></div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="character-dots-container">
+                <button class="character-dot character-dot-active" type="button" data-slide="0"></button>
+                <button class="character-dot" type="button" data-slide="1"></button>
+                <button class="character-dot" type="button" data-slide="2"></button>
+                <button class="character-dot" type="button" data-slide="3"></button>
+                <button class="character-dot" type="button" data-slide="4"></button>
+              </div>
+
+              <div class="character-choose-container">
+                <button class="character-choose-btn" type="button" id="chooseCharacterBtn">
+                  <div class="text-wrapper"><span class="character-choose-text">Select Coach</span></div>
+                </button>
+              </div>
+            </div>
+
+            <div class="home-indicator-container"><span class="home-indicator"></span></div>
+          </div>
+
+          <!-- GOALS (linked from edit, sub-screen) -->
+          <div class="screen" data-screen="goals">
+            <div class="status-bar-container">
+              <div class="status-bar-left-container"><span class="status-bar-time">06:04</span></div>
+              <div class="status-bar-right-container">
+                <div class="status-bar-icon-wrapper"><i data-lucide="signal" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-icon-wrapper"><i data-lucide="wifi" class="status-bar-icon-svg"></i></div>
+                <div class="status-bar-battery-container"><div class="status-bar-icon-wrapper"><i data-lucide="battery-full" class="status-bar-icon-svg"></i></div></div>
+              </div>
+            </div>
+
+            <div class="goals-content-container">
+              <div class="goals-header-container">
+                <button class="goals-back-inline-btn" type="button" data-nav="edit">
+                  <div class="icon-wrapper"><i data-lucide="arrow-left" class="icon-svg icon-svg-link"></i></div>
+                </button>
+                <div class="goals-title-block-container">
+                  <span class="goals-title-text">Linked Goals</span>
+                  <span class="goals-subtitle-text">Attached to Morning Rise</span>
+                </div>
+              </div>
+
+              <div class="streak-banner-container">
+                <div class="streak-icon-wrapper"><i data-lucide="flame" class="icon-svg streak-icon streak-icon-lg"></i></div>
+                <div class="streak-banner-text-container">
+                  <span class="streak-banner-value">7 day streak</span>
+                  <span class="streak-banner-label">Keep the momentum going</span>
+                </div>
+              </div>
+
+              <div class="goals-list-container">
+                <div class="goal-card-container goal-card-added">
+                  <div class="goal-added-icon-container">
+                    <div class="goal-added-icon-wrapper"><i data-lucide="droplets" class="icon-svg goal-added-icon-svg"></i></div>
+                  </div>
+                  <div class="goal-text-container">
+                    <div class="goal-added-badge-container"><span class="goal-added-badge-text">AI created</span></div>
+                    <span class="goal-text">Drink water every morning</span>
+                  </div>
+                </div>
+                <div class="goal-card-container goal-card-added">
+                  <div class="goal-added-icon-container">
+                    <div class="goal-added-icon-wrapper"><i data-lucide="footprints" class="icon-svg goal-added-icon-svg"></i></div>
+                  </div>
+                  <div class="goal-text-container">
+                    <div class="goal-added-badge-container"><span class="goal-added-badge-text">AI created</span></div>
+                    <span class="goal-text">Run 3× per week</span>
+                  </div>
+                </div>
+                <div class="goal-card-container goal-card-added">
+                  <div class="goal-added-icon-container">
+                    <div class="goal-added-icon-wrapper"><i data-lucide="stretch-horizontal" class="icon-svg goal-added-icon-svg"></i></div>
+                  </div>
+                  <div class="goal-text-container">
+                    <div class="goal-added-badge-container"><span class="goal-added-badge-text">AI created</span></div>
+                    <span class="goal-text">Stretch after waking up</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="goals-fab-container">
+                <button class="goals-add-btn" type="button" data-nav="chat">
+                  <div class="icon-wrapper"><i data-lucide="plus" class="icon-svg icon-svg-btn"></i></div>
+                  <div class="text-wrapper"><span class="goals-add-text">Add via AI Chat</span></div>
+                </button>
+              </div>
+            </div>
+
+            <div class="home-indicator-container"><span class="home-indicator"></span></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="screen-nav-container">
+      <div class="screen-nav-label-container">
+        <span class="screen-nav-label">Demo · AI Morning Coach</span>
+      </div>
+      <div class="screen-nav-value-container">
+        <span class="screen-nav-value">Wake up with a voice that knows your goals</span>
+      </div>
+      <div class="screen-nav-buttons-container">
+        <button class="screen-nav-btn screen-nav-btn-active" type="button" data-screen="home">1 Alarms</button>
+        <button class="screen-nav-btn" type="button" data-screen="edit">2 Create</button>
+        <button class="screen-nav-btn" type="button" data-screen="chat">3 AI Chat</button>
+        <button class="screen-nav-btn" type="button" data-screen="wakeup">4 Wake Up</button>
+        <button class="screen-nav-btn" type="button" data-screen="character">5 Coach</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
